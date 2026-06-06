@@ -1,0 +1,240 @@
+{
+  "stats": {
+    "suites": 3,
+    "tests": 4,
+    "passes": 4,
+    "pending": 0,
+    "failures": 0,
+    "testsRegistered": 4,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false,
+    "start": "2026-06-06T14:16:20.011Z",
+    "end": "2026-06-06T14:16:34.960Z",
+    "duration": 14949
+  },
+  "results": [
+    {
+      "uuid": "b1d8cdfc-1396-47b7-93a5-eed02b19823e",
+      "title": "",
+      "fullFile": "cypress\\e2e\\dashboard\\product.cy.js",
+      "file": "cypress\\e2e\\dashboard\\product.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "b6cad930-6641-4569-ba61-bae7519920a0",
+          "title": "Product Flow",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "adds a product using custom command",
+              "fullTitle": "Product Flow adds a product using custom command",
+              "timedOut": null,
+              "duration": 2050,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.login();\ncy.addProduct({\n  name: 'Test Widget',\n  price: '$99',\n  category: 'Tools'\n});\ncy.url().should('include', '/dashboard');",
+              "err": {},
+              "uuid": "cb0032b3-7bb6-452d-87f4-d7ecadb0e6b3",
+              "parentUUID": "b6cad930-6641-4569-ba61-bae7519920a0",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "cb0032b3-7bb6-452d-87f4-d7ecadb0e6b3"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 2050,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "8411e861-eb23-420d-9d48-1c8b761cb0ec",
+      "title": "",
+      "fullFile": "cypress\\e2e\\auth\\session-login.cy.js",
+      "file": "cypress\\e2e\\auth\\session-login.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "8f4b30fa-a27a-4b58-884c-cb77cf490f82",
+          "title": "Login with cy.session()",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "accesses the dashboard with session cache",
+              "fullTitle": "Login with cy.session() accesses the dashboard with session cache",
+              "timedOut": null,
+              "duration": 1449,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "// Cypress restores the session automatically here\ncy.visit('/dashboard');\ncy.contains('Product Dashboard');",
+              "err": {},
+              "uuid": "39644be9-26cc-4666-b0e5-5dddb0d6d15e",
+              "parentUUID": "8f4b30fa-a27a-4b58-884c-cb77cf490f82",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "navigates to Add Product page using session",
+              "fullTitle": "Login with cy.session() navigates to Add Product page using session",
+              "timedOut": null,
+              "duration": 71,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit('/add-product');\ncy.contains('Add New Product');",
+              "err": {},
+              "uuid": "5c0ce381-66f7-48bb-be2e-5f97f459992f",
+              "parentUUID": "8f4b30fa-a27a-4b58-884c-cb77cf490f82",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "39644be9-26cc-4666-b0e5-5dddb0d6d15e",
+            "5c0ce381-66f7-48bb-be2e-5f97f459992f"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 1520,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    },
+    {
+      "uuid": "d63bebdb-c068-449e-98bf-9be8004bafae",
+      "title": "",
+      "fullFile": "cypress\\e2e\\auth\\login.cy.js",
+      "file": "cypress\\e2e\\auth\\login.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "063bee59-53a6-49ef-bddb-01d2addb8612",
+          "title": "Login Flow",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "logs in using custom command",
+              "fullTitle": "Login Flow logs in using custom command",
+              "timedOut": null,
+              "duration": 858,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.login();\ncy.url().should('include', '/dashboard');",
+              "err": {},
+              "uuid": "00747455-3e5d-45e2-88f1-82eecc96d357",
+              "parentUUID": "063bee59-53a6-49ef-bddb-01d2addb8612",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "00747455-3e5d-45e2-88f1-82eecc96d357"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 858,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": false,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}
